@@ -1,0 +1,1331 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kaeliss-site</title>
+  <link href="/src/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+  <header class="fixed w-full top-0 z-50  backdrop-blur-sm border-b border-gray-800 bg-black">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center space-x-3">
+          <div
+            class="w-25 h-15 flex items-center justify-center">
+            <a href="#" class="block">
+              <img src="./assets/logoKaeliss.png" alt="Kaeliss Factory Logo" class="h-24 w-auto">
+            </a>
+          </div>
+          <div>
+            <div class="text-xl font-bold text-amber-50">Kaeliss Factory</div>
+            <div class="text-xs text-gray-400">Covering &amp; Personnalisation</div>
+          </div>
+        </div>
+        <nav class="hidden md:flex items-center space-x-8" id="nav_tab">
+          <button data-page="home"
+            class="text-white font-medium hover:text-kaeliss-orange transition active-nav">Accueil</button>
+          <button data-page="services" class="text-gray-300 hover:text-kaeliss-orange transition">services</button>
+          <button data-page="realisations"
+            class="text-gray-300 hover:text-kaeliss-orange transition">portifolio</button>
+          <button data-page="about" class="text-gray-300 hover:text-kaeliss-orange transition">about</button>
+          <button data-page="contact" class="text-gray-300 hover:text-kaeliss-orange transition">contact</button>
+        </nav>
+        <div class="flex items-center space-x-4">
+          <a href="#" class="text-gray-300 hover:text-kaeliss-orange transition">
+            <svg class="svg-inline--fa fa-instagram w-6 h-6" aria-hidden="true" focusable="false" data-prefix="fab"
+              data-icon="instagram" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"
+              data-fa-i2svg="">
+              <path fill="currentColor"
+                d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z">
+              </path>
+            </svg>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-kaeliss-orange transition">
+            <svg class="svg-inline--fa fa-facebook w-6 h-6" aria-hidden="true" focusable="false" data-prefix="fab"
+              data-icon="facebook" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+              <path fill="currentColor"
+                d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z">
+              </path>
+            </svg>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-kaeliss-orange transition">
+            <svg class="svg-inline--fa fa-whatsapp w-6 h-6" aria-hidden="true" focusable="false" data-prefix="fab"
+              data-icon="whatsapp" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+              <path fill="currentColor"
+                d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z">
+              </path>
+            </svg>
+          </a>
+          <a href="#devis"
+            class="bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple px-6 py-2.5 rounded-full font-semibold hover:shadow-lg hover:shadow-kaeliss-purple/50 transition">
+            Devis Gratuit
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <div class="page block bg-black" id="home">
+      <!--<section id="hero-section" class="relative h-[800px] mt-16 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-kaeliss-dark via-purple-900/20 to-kaeliss-dark z-10"></div>
+
+        <div class="before-after-container h-full" id="beforeAfterContainer">
+          <div class="before-image w-full h-full">
+            <img class="w-full h-full object-cover"
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/68d5670ced-fa7019bb4b4fd8915bc3.png"
+              alt="luxury sports car before customization, stock silver color, plain vehicle, studio lighting, professional automotive photography">
+          </div>
+
+          <div class="after-image" id="afterImage" style="width: 50%;">
+            <img class="h-full object-cover"
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/784bddb872-bd93940bd286d0c563e2.png"
+              alt="luxury sports car with vibrant orange and purple custom vinyl wrap, aggressive design, matte finish, studio lighting, professional automotive photography">
+          </div>
+
+          <div class="before-after-slider" id="slider" style="left: 50%;">
+            <div class="slider-button">
+              <i class="text-kaeliss-purple text-xs" data-fa-i2svg=""><svg class="svg-inline--fa fa-chevron-left"
+                  aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-left" role="img"
+                  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg="">
+                  <path fill="currentColor"
+                    d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z">
+                  </path>
+                </svg></i>
+              <i class="text-kaeliss-orange text-xs" data-fa-i2svg=""><svg class="svg-inline--fa fa-chevron-right"
+                  aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-right" role="img"
+                  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg="">
+                  <path fill="currentColor"
+                    d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z">
+                  </path>
+                </svg></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute inset-0 z-20 flex items-center">
+          <div class="max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-2xl">
+              <div
+                class="inline-block px-4 py-2 bg-kaeliss-purple/30 backdrop-blur-sm rounded-full mb-6 border border-kaeliss-purple/50">
+                <span class="text-kaeliss-orange font-semibold">★</span> Expert en Personnalisation Automobile
+              </div>
+              <h1 class="text-6xl font-black mb-6 leading-tight">
+                Transformez Votre
+                <span class="bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple bg-clip-text text-transparent">
+                  Véhicule</span>
+              </h1>
+              <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                Covering complet, marquage publicitaire et vitres teintées. Donnez vie à vos projets avec Kaeliss
+                Factory à Riaz.
+              </p>
+              <div class="flex items-center space-x-4">
+                <a href="#devis"
+                  class="bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple px-8 py-4 rounded-full font-bold text-lg hover:shadow-2xl hover:shadow-kaeliss-purple/50 transition transform hover:scale-105">
+                  Demander un Devis
+                </a>
+                <a href="#portfolio"
+                  class="border-2 border-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-kaeliss-dark transition">
+                  Voir nos Réalisations
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20">
+          <div class="animate-bounce">
+            <i class="text-3xl text-kaeliss-orange" data-fa-i2svg=""><svg class="svg-inline--fa fa-chevron-down"
+                aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" role="img"
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+                <path fill="currentColor"
+                  d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z">
+                </path>
+              </svg></i>
+          </div>
+        </div>
+      </section>-->
+      <section id="hero-section" class="relative h-[600px] mt-16 overflow-hidden text-white">
+        <div class="absolute inset-0 bg-gradient-to-b from-kaeliss-dark to-gray-900""></div>
+
+        <div class="container mx-auto px-6 h-full relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 h-full items-center">
+            <div class="animate-fade-in">
+              <div
+                class="inline-block px-4 py-2 bg-kaeliss-purple/20 border border-kaeliss-purple/50 rounded-full mb-6">
+                <span class="text-kaeliss-orange text-sm font-semibold">EXPERTISE DEPUIS 2015</span>
+              </div>
+              <h1 class="text-5xl lg:text-6xl font-display font-bold mb-6 leading-tight">
+                Transformez votre véhicule en <span class="bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple bg-clip-text text-transparent">œuvre d'art</span>
+              </h1>
+              <p class="text-xl text-white/80 mb-8 leading-relaxed">
+                Covering complet et partiel, marquage publicitaire et vitres teintées.
+                Votre imagination, notre expertise.
+              </p>
+              <div class="flex flex-wrap gap-4">
+                <a href="#devis"
+                  class="px-8 py-4 bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple rounded-full text-white font-semibold text-lg hover:shadow-2xl hover:shadow-kaeliss-purple/50 transition-all duration-300 inline-flex items-center">
+                  Obtenir un devis gratuit
+                  <i class="ml-2" data-fa-i2svg=""><svg class="svg-inline--fa fa-arrow-right" aria-hidden="true"
+                      focusable="false" data-prefix="fas" data-icon="arrow-right" role="img"
+                      xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z">
+                      </path>
+                    </svg></i>
+                </a>
+                <a href="#portfolio"
+                  class="px-8 py-4 border-2 border-white/30 rounded-full text-white font-semibold text-lg hover:bg-white/10 transition-all duration-300 inline-flex items-center">
+                  Voir nos réalisations
+                </a>
+              </div>
+
+              <div class="flex items-center space-x-6 mt-12">
+                <div class="text-center">
+                  <div class="text-3xl font-bold bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple bg-clip-text text-transparent">500+</div>
+                  <div class="text-sm text-white/60">Projets réalisés</div>
+                </div>
+                <div class="w-px h-12 bg-white/20"></div>
+                <div class="text-center">
+                  <div class="text-3xl font-bold bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple bg-clip-text text-transparent">100%</div>
+                  <div class="text-sm text-white/60">Satisfaction client</div>
+                </div>
+                <div class="w-px h-12 bg-white/20"></div>
+                <div class="text-center">
+                  <div class="text-3xl font-bold bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple bg-clip-text text-transparent">8+</div>
+                  <div class="text-sm text-white/60">Années d'expérience</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative h-[500px] before-after-container rounded-2xl overflow-hidden shadow-2xl">
+              <img class="w-full h-full object-cover"
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/68d5670ced-d6dd75ada2fde35b592b.png"
+                alt="luxury sports car before customization, side view, plain factory color, professional studio lighting, high quality automotive photography">
+
+              <div class="after-image">
+                <img class="w-full h-full object-cover"
+                  src="https://storage.googleapis.com/uxpilot-auth.appspot.com/9cc80406c2-d55a07c913f0a715186f.png"
+                  alt="luxury sports car after custom vinyl wrap, vibrant orange and purple gradient design, side view, professional studio lighting, high quality automotive photography">
+              </div>
+
+              <div class="slider-line" id="sliderLine">
+                <div class="slider-handle">
+                  <svg class="w-6 h-6 svg-inline--fa fa-arrows-left-right" aria-hidden="true"
+                      focusable="false" data-prefix="fas" data-icon="arrows-left-right" role="img"
+                      xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M406.6 374.6l96-96c12.5-12.5 12.5-32.8 0-45.3l-96-96c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224l-293.5 0 41.4-41.4c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-96 96c-12.5 12.5-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 288l293.5 0-41.4 41.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0z">
+                      </path>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="absolute bottom-6 left-6 bg-black/70 backdrop-blur-sm px-4 py-2 rounded-lg">
+                <span class="text-sm font-semibold text-white">AVANT</span>
+              </div>
+              <div
+                class="absolute bottom-6 right-6 bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple px-4 py-2 rounded-lg">
+                <span class="text-sm font-semibold text-white">APRÈS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="services" class="py-24 bg-gradient-to-b from-kaeliss-dark to-gray-900">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <div class="inline-block px-4 py-2 bg-kaeliss-purple/20 rounded-full mb-4">
+                <span class="text-kaeliss-orange font-semibold">NOS SERVICES</span>
+            </div>
+            <h2 class="text-5xl font-black mb-6 text-white">Expertise &amp; Créativité</h2>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+                Des solutions complètes pour personnaliser et protéger votre véhicule
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div id="service-covering" class="group relative bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl p-8 border border-gray-700 hover:border-kaeliss-orange transition-all hover:shadow-2xl hover:shadow-kaeliss-orange/20">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-kaeliss-orange/10 rounded-full blur-3xl group-hover:bg-kaeliss-orange/20 transition"></div>
+                <div class="relative">
+                    <div class="w-16 h-16 bg-gradient-to-br from-kaeliss-orange to-kaeliss-purple rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white svg-inline--fa fa-paint-roller" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="paint-roller" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0H352c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V64zM160 352c0-17.7 14.3-32 32-32V304c0-44.2 35.8-80 80-80H416c17.7 0 32-14.3 32-32V160 69.5c37.3 13.2 64 48.7 64 90.5v32c0 53-43 96-96 96H272c-8.8 0-16 7.2-16 16v16c17.7 0 32 14.3 32 32V480c0 17.7-14.3 32-32 32H192c-17.7 0-32-14.3-32-32V352z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Covering Complet &amp; Partiel</h3>
+                    <p class="text-gray-400 mb-6">
+                        Transformation totale ou partielle de votre véhicule avec des films de haute qualité. Protection et esthétique garanties.
+                    </p>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-orange-vibrant" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Covering intégral
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-orange-vibrant" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Covering partiel
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-orange-vibrant" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Finitions mat, brillant, satin
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div id="service-marquage" class="group relative bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl p-8 border border-gray-700 hover:border-kaeliss-purple transition-all hover:shadow-2xl hover:shadow-kaeliss-purple/20">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-kaeliss-purple/10 rounded-full blur-3xl group-hover:bg-kaeliss-purple/20 transition"></div>
+                <div class="relative">
+                    <div class="w-16 h-16 bg-gradient-to-br from-kaeliss-purple to-kaeliss-orange rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white svg-inline--fa fa-bullhorn" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bullhorn" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M480 32c0-12.9-7.8-24.6-19.8-29.6s-25.7-2.2-34.9 6.9L381.7 53c-48 48-113.1 75-181 75H192 160 64c-35.3 0-64 28.7-64 64v96c0 35.3 28.7 64 64 64l0 128c0 17.7 14.3 32 32 32h64c17.7 0 32-14.3 32-32V352l8.7 0c67.9 0 133 27 181 75l43.6 43.6c9.2 9.2 22.9 11.9 34.9 6.9s19.8-16.6 19.8-29.6V300.4c18.6-8.8 32-32.5 32-60.4s-13.4-51.6-32-60.4V32zm-64 76.7V240 371.3C357.2 317.8 280.5 288 200.7 288H192V192h8.7c79.8 0 156.5-29.8 215.3-83.3z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Marquage Publicitaire</h3>
+                    <p class="text-gray-400 mb-6">
+                        Transformez votre véhicule en support publicitaire mobile. Design personnalisé et impression haute résolution.
+                    </p>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-violet-deep" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Création graphique
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-violet-deep" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Lettrage &amp; logos
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-violet-deep" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Flottes professionnelles
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div id="service-vitres" class="group relative bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl p-8 border border-gray-700 hover:border-kaeliss-orange transition-all hover:shadow-2xl hover:shadow-kaeliss-orange/20">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-kaeliss-orange/10 rounded-full blur-3xl group-hover:bg-kaeliss-orange/20 transition"></div>
+                <div class="relative">
+                    <div class="w-16 h-16 bg-gradient-to-br from-kaeliss-orange to-kaeliss-purple rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white svg-inline--fa fa-shield-halved" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="shield-halved" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 0c4.6 0 9.2 1 13.4 2.9L457.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0zm0 66.8V444.8C394 378 431.1 230.1 432 141.4L256 66.8l0 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Vitres Teintées</h3>
+                    <p class="text-gray-400 mb-6">
+                        Protection solaire et intimité préservée. Films homologués pour un confort optimal et une esthétique raffinée.
+                    </p>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-orange-vibrant" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Films homologués
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-orange-vibrant" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Protection UV
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 svg-inline--fa fa-check text-orange-vibrant" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg>
+                            Plusieurs teintes disponibles
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+      <section id="portfolio" class="py-24 bg-kaeliss-dark">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="text-center mb-16">
+            <div class="inline-block px-4 py-2 bg-kaeliss-orange/20 rounded-full mb-4">
+              <span class="text-kaeliss-orange font-semibold">PORTFOLIO</span>
+            </div>
+            <h2 class="text-5xl font-black mb-6 text-white">Nos Réalisations</h2>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+              Découvrez quelques-uns de nos projets les plus emblématiques
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 mb-8">
+            <div id="portfolio-item-1" class="group relative h-80 rounded-2xl overflow-hidden cursor-pointer">
+              <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b15c9f44f3-b786e4ab9578176329cd.png"
+                alt="sports car with orange matte vinyl wrap, aggressive styling, professional photography">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-kaeliss-dark via-kaeliss-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                <div class="absolute bottom-6 left-6 right-6">
+                  <h3 class="text-xl font-bold mb-2">Covering Sport Orange</h3>
+                  <p class="text-gray-300">Transformation complète • Finition mat</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="portfolio-item-2" class="group relative h-80 rounded-2xl overflow-hidden cursor-pointer">
+              <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/2f3d9faa5c-42e8f8f3ab8616f0bcca.png"
+                alt="delivery van with company branding wrap, professional commercial vehicle graphics">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-kaeliss-dark via-kaeliss-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                <div class="absolute bottom-6 left-6 right-6">
+                  <h3 class="text-xl font-bold mb-2">Marquage Professionnel</h3>
+                  <p class="text-gray-300">Flotte commerciale • Design personnalisé</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="portfolio-item-3" class="group relative h-80 rounded-2xl overflow-hidden cursor-pointer">
+              <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/f840b846ab-8978ed6ab6f876136f42.png"
+                alt="luxury sedan with purple chrome wrap, metallic finish, studio lighting">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-kaeliss-dark via-kaeliss-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                <div class="absolute bottom-6 left-6 right-6">
+                  <h3 class="text-xl font-bold mb-2">Covering Chrome Violet</h3>
+                  <p class="text-gray-300">Finition premium • Effet miroir</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div id="portfolio-item-4" class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer">
+              <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/54b73bec2e-5a28c1f917e4b6ff06cb.png"
+                alt="SUV with tinted windows, sleek black finish, professional automotive photography">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-kaeliss-dark via-kaeliss-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                <div class="absolute bottom-6 left-6 right-6">
+                  <h3 class="text-2xl font-bold mb-2">Vitres Teintées Premium</h3>
+                  <p class="text-gray-300">Protection totale • Film haute performance</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="portfolio-item-5" class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer">
+              <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/fc0f0b5b11-631efed78bc73bf6b098.png"
+                alt="racing car with gradient wrap orange to purple, motorsport design">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-kaeliss-dark via-kaeliss-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                <div class="absolute bottom-6 left-6 right-6">
+                  <h3 class="text-2xl font-bold mb-2">Design Racing Custom</h3>
+                  <p class="text-gray-300">Création unique • Dégradé sur mesure</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-12">
+            <a href="#contact"
+              class="inline-block bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple px-8 py-4 rounded-full font-bold text-lg hover:shadow-2xl hover:shadow-kaeliss-purple/50 transition">
+              Voir Plus de Réalisations
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="py-24 bg-gradient-to-b from-kaeliss-dark to-gray-900 text-white">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="inline-block px-4 py-2 bg-kaeliss-purple/20 rounded-full mb-6">
+                    <span class="text-kaeliss-orange font-semibold">À PROPOS</span>
+                </div>
+                <h2 class="text-5xl font-black mb-6">Kaeliss Factory</h2>
+                <p class="text-xl text-gray-300 mb-6 leading-relaxed">
+                    Basée à <span class="text-kaeliss-orange font-semibold">Riaz (1632)</span>, Kaeliss Factory est votre partenaire de confiance pour la personnalisation automobile.
+                </p>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                    Notre expertise en covering, marquage publicitaire et teintage de vitres nous permet de transformer chaque véhicule en une œuvre unique. Nous combinons savoir-faire technique, créativité et matériaux premium pour garantir des résultats exceptionnels.
+                </p>
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-kaeliss-orange/20 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                            <svg class="w-6 h-6 svg-inline--fa fa-award text-orange-vibrant" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="award" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg=""><path fill="currentColor" d="M173.8 5.5c11-7.3 25.4-7.3 36.4 0L228 17.2c6 3.9 13 5.8 20.1 5.4l21.3-1.3c13.2-.8 25.6 6.4 31.5 18.2l9.6 19.1c3.2 6.4 8.4 11.5 14.7 14.7L344.5 83c11.8 5.9 19 18.3 18.2 31.5l-1.3 21.3c-.4 7.1 1.5 14.2 5.4 20.1l11.8 17.8c7.3 11 7.3 25.4 0 36.4L366.8 228c-3.9 6-5.8 13-5.4 20.1l1.3 21.3c.8 13.2-6.4 25.6-18.2 31.5l-19.1 9.6c-6.4 3.2-11.5 8.4-14.7 14.7L301 344.5c-5.9 11.8-18.3 19-31.5 18.2l-21.3-1.3c-7.1-.4-14.2 1.5-20.1 5.4l-17.8 11.8c-11 7.3-25.4 7.3-36.4 0L156 366.8c-6-3.9-13-5.8-20.1-5.4l-21.3 1.3c-13.2 .8-25.6-6.4-31.5-18.2l-9.6-19.1c-3.2-6.4-8.4-11.5-14.7-14.7L39.5 301c-11.8-5.9-19-18.3-18.2-31.5l1.3-21.3c.4-7.1-1.5-14.2-5.4-20.1L5.5 210.2c-7.3-11-7.3-25.4 0-36.4L17.2 156c3.9-6 5.8-13 5.4-20.1l-1.3-21.3c-.8-13.2 6.4-25.6 18.2-31.5l19.1-9.6C65 70.2 70.2 65 73.4 58.6L83 39.5c5.9-11.8 18.3-19 31.5-18.2l21.3 1.3c7.1 .4 14.2-1.5 20.1-5.4L173.8 5.5zM272 192a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM1.3 441.8L44.4 339.3c.2 .1 .3 .2 .4 .4l9.6 19.1c11.7 23.2 36 37.3 62 35.8l21.3-1.3c.2 0 .5 0 .7 .2l17.8 11.8c5.1 3.3 10.5 5.9 16.1 7.7l-37.6 89.3c-2.3 5.5-7.4 9.2-13.3 9.7s-11.6-2.2-14.8-7.2L74.4 455.5l-56.1 8.3c-5.7 .8-11.4-1.5-15-6s-4.3-10.7-2.1-16zm248 60.4L211.7 413c5.6-1.8 11-4.3 16.1-7.7l17.8-11.8c.2-.1 .4-.2 .7-.2l21.3 1.3c26 1.5 50.3-12.6 62-35.8l9.6-19.1c.1-.2 .2-.3 .4-.4l43.2 102.5c2.2 5.3 1.4 11.4-2.1 16s-9.3 6.9-15 6l-56.1-8.3-32.2 49.2c-3.2 5-8.9 7.7-14.8 7.2s-11-4.3-13.3-9.7z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-1">Expertise Reconnue</h4>
+                            <p class="text-gray-400">Plus de 10 ans d'expérience dans le domaine</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-kaeliss-purple/20 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                            <svg class="w-6 h-6 svg-inline--fa fa-star text-violet-deep" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-1">Qualité Premium</h4>
+                            <p class="text-gray-400">Matériaux haut de gamme et finitions soignées</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-kaeliss-orange/20 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                            <svg class="w-6 h-6 svg-inline--fa fa-users text-orange-vibrant" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="users" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" data-fa-i2svg=""><path fill="currentColor" d="M144 0a80 80 0 1 1 0 160A80 80 0 1 1 144 0zM512 0a80 80 0 1 1 0 160A80 80 0 1 1 512 0zM0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96c-.2 0-.4 0-.7 0H21.3C9.6 320 0 310.4 0 298.7zM405.3 320c-.2 0-.4 0-.7 0c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7C592.2 192 640 239.8 640 298.7c0 11.8-9.6 21.3-21.3 21.3H405.3zM224 224a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zM128 485.3C128 411.7 187.7 352 261.3 352H378.7C452.3 352 512 411.7 512 485.3c0 14.7-11.9 26.7-26.7 26.7H154.7c-14.7 0-26.7-11.9-26.7-26.7z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-1">Service Personnalisé</h4>
+                            <p class="text-gray-400">Accompagnement sur mesure pour chaque projet</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#contact" class="inline-block border-2 border-kaeliss-orange px-8 py-3 rounded-full font-bold hover:bg-kaeliss-orange transition">
+                    Contactez-nous
+                </a>
+            </div>
+            
+            <div class="relative">
+                <div class="absolute -top-8 -right-8 w-64 h-64 bg-kaeliss-purple/20 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-8 -left-8 w-64 h-64 bg-kaeliss-orange/20 rounded-full blur-3xl"></div>
+                <div class="relative h-[600px] rounded-2xl overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/46e2f3b9d8-71b7af7606578220fe0b.png" alt="professional car detailing workshop, modern garage with custom wrapped vehicles, professional lighting">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="devis" class="py-24 bg-kaeliss-dark text-white">
+    <div class="max-w-4xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <div class="inline-block px-4 py-2 bg-kaeliss-orange/20 rounded-full mb-4">
+                <span class="text-kaeliss-orange font-semibold">DEMANDE DE DEVIS</span>
+            </div>
+            <h2 class="text-5xl font-black mb-6">Votre Projet sur Mesure</h2>
+            <p class="text-xl text-gray-400">
+                Décrivez-nous votre projet et recevez un devis personnalisé sous 24h
+            </p>
+        </div>
+        
+        <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl p-8 border border-gray-700">
+            <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Nom complet</label>
+                        <input type="text" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-kaeliss-orange transition" placeholder="Jean Dupont">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Email</label>
+                        <input type="email" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-kaeliss-orange transition" placeholder="jean@exemple.ch">
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Téléphone</label>
+                        <input type="tel" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-kaeliss-orange transition" placeholder="+41 XX XXX XX XX">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Type de service</label>
+                        <select class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-kaeliss-orange transition">
+                            <option>Covering complet</option>
+                            <option>Covering partiel</option>
+                            <option>Marquage publicitaire</option>
+                            <option>Vitres teintées</option>
+                            <option>Autre</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Marque et modèle du véhicule</label>
+                    <input type="text" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-kaeliss-orange transition" placeholder="Ex: BMW M3, Mercedes AMG, Audi RS6...">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Description du projet</label>
+                    <textarea rows="5" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-kaeliss-orange transition" placeholder="Décrivez votre projet en détail : couleurs souhaitées, style, zones à couvrir..."></textarea>
+                </div>
+                
+                <div class="flex items-start">
+                    <input type="checkbox" class="mt-1 mr-3">
+                    <label class="text-sm text-gray-400">
+                        J'accepte que mes données soient utilisées pour me recontacter concernant ma demande de devis
+                    </label>
+                </div>
+                
+                <button type="submit" class="w-full bg-gradient-to-r from-kaeliss-orange to-kaeliss-purple py-4 rounded-full font-bold text-lg hover:shadow-2xl hover:shadow-kaeliss-purple/50 transition">
+                    Envoyer ma Demande
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+      <section class="py-24 bg-gradient-to-b from-kaeliss-dark to-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid md:grid-cols-2 gap-16">
+            <div>
+              <div class="inline-block px-4 py-2 bg-kaeliss-purple/20 rounded-full mb-6">
+                <span class="text-kaeliss-orange font-semibold">CONTACT</span>
+              </div>
+              <h2 class="text-5xl font-black mb-6">Parlons de Votre Projet</h2>
+              <p class="text-xl text-gray-400 mb-8">
+                Notre équipe est à votre écoute pour répondre à toutes vos questions
+              </p>
+
+              <div class="space-y-6">
+                <div class="flex items-start">
+                  <div
+                    class="w-14 h-14 bg-kaeliss-orange/20 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                    <svg class="w-7 h-7 svg-inline--fa fa-location- text-orange-vibrant" aria-hidden="true"
+                      focusable="false" data-prefix="fas" data-icon="location-dot" role="img"
+                      xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Adresse</h4>
+                    <p class="text-gray-400">1632 Riaz, Suisse</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div
+                    class="w-14 h-14 bg-kaeliss-purple/20 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                    <svg class="w-7 h-7 svg-inline--fa fa-phone text-violet-deep" aria-hidden="true" focusable="false"
+                      data-prefix="fas" data-icon="phone" role="img" xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 512 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Téléphone</h4>
+                    <p class="text-gray-400">+41 XX XXX XX XX</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div
+                    class="w-14 h-14 bg-kaeliss-orange/20 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                    <svg class="w-7 h-7 svg-inline--fa fa-envelope text-orange-vibrant" aria-hidden="true"
+                      focusable="false" data-prefix="fas" data-icon="envelope" role="img"
+                      xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Email</h4>
+                    <p class="text-gray-400">contact@kaeliss-factory.ch</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div
+                    class="w-14 h-14 bg-kaeliss-purple/20 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                    <svg class="w-7 h-7 svg-inline--fa fa-clock text-violet-deep" aria-hidden="true" focusable="false"
+                      data-prefix="fas" data-icon="clock" role="img" xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 512 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Horaires</h4>
+                    <p class="text-gray-400">Lun - Ven: 8h00 - 18h00</p>
+                    <p class="text-gray-400">Sam: 9h00 - 16h00</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 pt-8 border-t border-gray-700">
+                <h4 class="font-bold mb-4">Suivez-nous</h4>
+                <div class="flex space-x-4">
+                  <a href="#"
+                    class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-kaeliss-orange transition">
+                    <svg class="w-6 h-6 svg-inline--fa fa-instagram" aria-hidden="true" focusable="false"
+                      data-prefix="fab" data-icon="instagram" role="img" xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 448 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z">
+                      </path>
+                    </svg>
+                  </a>
+                  <a href="#"
+                    class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-kaeliss-purple transition">
+                    <svg class="w-6 h-6 svg-inline--fa fa-facebook" aria-hidden="true" focusable="false"
+                      data-prefix="fab" data-icon="facebook" role="img" xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 512 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z">
+                      </path>
+                    </svg>
+                  </a>
+                  <a href="#"
+                    class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-kaeliss-orange transition">
+                    <svg class="w-6 h-6 svg-inline--fa fa-whatsapp" aria-hidden="true" focusable="false"
+                      data-prefix="fab" data-icon="whatsapp" role="img" xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 448 512" data-fa-i2svg="">
+                      <path fill="currentColor"
+                        d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z">
+                      </path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative h-[600px] rounded-2xl overflow-hidden">
+              <img class="w-full h-full object-cover"
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/cb832d8960-a9a85c88e27498be1cf2.png"
+                alt="map location pin marker Riaz Switzerland, modern map interface with purple and orange accent colors">
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="page hidden" id="services">
+      <h1 class="bg-black">Pagina Services</h1>
+    </div>
+    <div class="page hidden bg-black" id="realisations">
+      <main id="main-content" class="pt-24">
+        <section id="hero-section" class="relative h-[400px] flex items-center justify-center overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-b from-violet-deep/50 to-black/90 z-10"></div>
+          <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-10 left-10 w-72 h-72 bg-violet-bright rounded-full blur-3xl"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-orange-vibrant rounded-full blur-3xl"></div>
+          </div>
+          <div class="relative z-20 text-center px-6 max-w-4xl mx-auto">
+            <h1
+              class="text-6xl md:text-7xl font-display font-bold mb-6 bg-gradient-to-r from-orange-vibrant via-violet-bright to-orange-light bg-clip-text text-transparent">
+              Nos Réalisations
+            </h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
+              Découvrez nos projets de covering automobile personnalisés à Riaz. Chaque véhicule raconte une histoire
+              unique.
+            </p>
+            <div class="mt-8 flex items-center justify-center space-x-4">
+              <div class="flex items-center space-x-2 text-orange-vibrant">
+                <svg class="svg-inline--fa fa-location-dot" aria-hidden="true" focusable="false" data-prefix="fas"
+                  data-icon="location-dot" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"
+                  data-fa-i2svg="">
+                  <path fill="currentColor"
+                    d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z">
+                  </path>
+                </svg>
+                <span class="font-semibold">Riaz, 1632</span>
+              </div>
+              <span class="text-gray-600">|</span>
+              <div class="flex items-center space-x-2 text-violet-bright">
+                <i data-fa-i2svg=""><svg class="svg-inline--fa fa-star" aria-hidden="true" focusable="false"
+                    data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 576 512" data-fa-i2svg="">
+                    <path fill="currentColor"
+                      d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z">
+                    </path>
+                  </svg></i>
+                <span class="font-semibold">50+ Projets Réalisés</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="filter-section" class="max-w-7xl mx-auto px-6 py-12">
+          <div class="flex flex-wrap items-center justify-center gap-4">
+            <button
+              class="px-6 py-3 bg-gradient-to-r from-orange-vibrant to-orange-light rounded-full font-semibold shadow-lg shadow-orange-vibrant/30 transition-all hover:scale-105">
+              Tous les Projets
+            </button>
+            <button
+              class="px-6 py-3 bg-violet-medium/50 border border-violet-bright/30 rounded-full font-semibold hover:bg-violet-bright/30 transition-all">
+              Covering Total
+            </button>
+            <button
+              class="px-6 py-3 bg-violet-medium/50 border border-violet-bright/30 rounded-full font-semibold hover:bg-violet-bright/30 transition-all">
+              Semi-Covering
+            </button>
+            <button
+              class="px-6 py-3 bg-violet-medium/50 border border-violet-bright/30 rounded-full font-semibold hover:bg-violet-bright/30 transition-all">
+              Décoration
+            </button>
+          </div>
+        </section>
+
+        <section id="gallery-section" class="max-w-7xl mx-auto px-6 pb-20">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <article id="project-1" class="group cursor-pointer">
+              <div
+                class="relative overflow-hidden rounded-2xl bg-violet-medium/30 border border-violet-bright/20 hover:border-orange-vibrant/50 transition-all duration-500">
+                <div class="h-80 overflow-hidden">
+                  <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    src="https://storage.googleapis.com/uxpilot-auth.appspot.com/3fc3a3d49f-2bdac7de2ec041e8b55f.png"
+                    alt="luxury sports car wrapped in matte orange and black vinyl wrap, professional automotive photography, studio lighting">
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                  class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                  <div class="flex items-center space-x-2 mb-2">
+                    <span class="px-3 py-1 bg-orange-vibrant/90 rounded-full text-xs font-semibold">Covering
+                      Total</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold mb-2">BMW M4 Competition</h3>
+                  <p class="text-gray-300 text-sm mb-4">Covering intégral mat orange et noir avec finitions carbone.
+                    Transformation complète en 5 jours.</p>
+                  <div class="flex items-center justify-between">
+                    <span class="text-orange-vibrant font-semibold flex items-center space-x-2">
+                      <i data-fa-i2svg=""><svg class="svg-inline--fa fa-arrow-right" aria-hidden="true"
+                          focusable="false" data-prefix="fas" data-icon="arrow-right" role="img"
+                          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z">
+                          </path>
+                        </svg></i>
+                      <span>Voir le projet</span>
+                    </span>
+                    <span class="text-sm text-gray-400">Mars 2024</span>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 px-2">
+                <h3 class="text-xl font-display font-bold mb-2 group-hover:text-orange-vibrant transition-colors">BMW M4
+                  Competition</h3>
+                <p class="text-gray-400 text-sm">Covering Total • Mat Orange &amp; Noir</p>
+              </div>
+            </article>
+
+            <article id="project-2" class="group cursor-pointer">
+              <div
+                class="relative overflow-hidden rounded-2xl bg-violet-medium/30 border border-violet-bright/20 hover:border-orange-vibrant/50 transition-all duration-500">
+                <div class="h-80 overflow-hidden">
+                  <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    src="https://storage.googleapis.com/uxpilot-auth.appspot.com/0a65674ad4-d6bfd0bd22ff4c632bd5.png"
+                    alt="mercedes amg wrapped in glossy purple vinyl, side profile, modern automotive photography">
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                  class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                  <div class="flex items-center space-x-2 mb-2">
+                    <span class="px-3 py-1 bg-violet-bright/90 rounded-full text-xs font-semibold">Covering Total</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold mb-2">Mercedes-AMG GT</h3>
+                  <p class="text-gray-300 text-sm mb-4">Violet brillant métallisé avec protection céramique. Finitions
+                    premium et détails chromés.</p>
+                  <div class="flex items-center justify-between">
+                    <span class="text-orange-vibrant font-semibold flex items-center space-x-2">
+                      <i data-fa-i2svg=""><svg class="svg-inline--fa fa-arrow-right" aria-hidden="true"
+                          focusable="false" data-prefix="fas" data-icon="arrow-right" role="img"
+                          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z">
+                          </path>
+                        </svg></i>
+                      <span>Voir le projet</span>
+                    </span>
+                    <span class="text-sm text-gray-400">Février 2024</span>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 px-2">
+                <h3 class="text-xl font-display font-bold mb-2 group-hover:text-orange-vibrant transition-colors">
+                  Mercedes-AMG GT</h3>
+                <p class="text-gray-400 text-sm">Covering Total • Violet Brillant</p>
+              </div>
+            </article>
+
+            <article id="project-3" class="group cursor-pointer">
+              <div
+                class="relative overflow-hidden rounded-2xl bg-violet-medium/30 border border-violet-bright/20 hover:border-orange-vibrant/50 transition-all duration-500">
+                <div class="h-80 overflow-hidden">
+                  <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    src="https://storage.googleapis.com/uxpilot-auth.appspot.com/45cbc5a5f5-0f4519ec8dce73b48094.png"
+                    alt="audi rs6 with racing stripes vinyl wrap, matte black with orange accents, dramatic lighting">
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                  class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                  <div class="flex items-center space-x-2 mb-2">
+                    <span class="px-3 py-1 bg-orange-light/90 rounded-full text-xs font-semibold">Semi-Covering</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold mb-2">Audi RS6 Avant</h3>
+                  <p class="text-gray-300 text-sm mb-4">Bandes racing orange sur noir mat. Design sportif et agressif
+                    avec logos personnalisés.</p>
+                  <div class="flex items-center justify-between">
+                    <span class="text-orange-vibrant font-semibold flex items-center space-x-2">
+                      <i data-fa-i2svg=""><svg class="svg-inline--fa fa-arrow-right" aria-hidden="true"
+                          focusable="false" data-prefix="fas" data-icon="arrow-right" role="img"
+                          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z">
+                          </path>
+                        </svg></i>
+                      <span>Voir le projet</span>
+                    </span>
+                    <span class="text-sm text-gray-400">Janvier 2024</span>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 px-2">
+                <h3 class="text-xl font-display font-bold mb-2 group-hover:text-orange-vibrant transition-colors">Audi
+                  RS6 Avant</h3>
+                <p class="text-gray-400 text-sm">Semi-Covering • Bandes Racing</p>
+              </div>
+            </article>
+
+            <article id="project-4" class="group cursor-pointer">
+              <div
+                class="relative overflow-hidden rounded-2xl bg-violet-medium/30 border border-violet-bright/20 hover:border-orange-vibrant/50 transition-all duration-500">
+                <div class="h-80 overflow-hidden">
+                  <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b2aab84e02-f6f7a96630fbb88d35c3.png"
+                    alt="porsche 911 wrapped in satin white vinyl, luxury car photography, showroom quality">
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                  class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                  <div class="flex items-center space-x-2 mb-2">
+                    <span class="px-3 py-1 bg-orange-vibrant/90 rounded-full text-xs font-semibold">Covering
+                      Total</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold mb-2">Porsche 911 Carrera</h3>
+                  <p class="text-gray-300 text-sm mb-4">Blanc satiné avec jantes orange personnalisées. Élégance et
+                    sportivité combinées.</p>
+                  <div class="flex items-center justify-between">
+                    <span class="text-orange-vibrant font-semibold flex items-center space-x-2">
+                      <i data-fa-i2svg=""><svg class="svg-inline--fa fa-arrow-right" aria-hidden="true"
+                          focusable="false" data-prefix="fas" data-icon="arrow-right" role="img"
+                          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z">
+                          </path>
+                        </svg></i>
+                      <span>Voir le projet</span>
+                    </span>
+                    <span class="text-sm text-gray-400">Décembre 2023</span>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 px-2">
+                <h3 class="text-xl font-display font-bold mb-2 group-hover:text-orange-vibrant transition-colors">
+                  Porsche 911 Carrera</h3>
+                <p class="text-gray-400 text-sm">Covering Total • Blanc Satiné</p>
+              </div>
+            </article>
+
+            <article id="project-5" class="group cursor-pointer">
+              <div
+                class="relative overflow-hidden rounded-2xl bg-violet-medium/30 border border-violet-bright/20 hover:border-orange-vibrant/50 transition-all duration-500">
+                <div class="h-80 overflow-hidden">
+                  <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    src="https://storage.googleapis.com/uxpilot-auth.appspot.com/03a64af6c7-f01f28c7ecb4909a1b12.png"
+                    alt="tesla model s with custom decals and graphics, electric blue accents, modern design">
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                  class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                  <div class="flex items-center space-x-2 mb-2">
+                    <span class="px-3 py-1 bg-violet-bright/90 rounded-full text-xs font-semibold">Décoration</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold mb-2">Tesla Model S</h3>
+                  <p class="text-gray-300 text-sm mb-4">Graphismes personnalisés bleu électrique. Design moderne et
+                    technologique pour véhicule électrique.</p>
+                  <div class="flex items-center justify-between">
+                    <span class="text-orange-vibrant font-semibold flex items-center space-x-2">
+                      <i data-fa-i2svg=""><svg class="svg-inline--fa fa-arrow-right" aria-hidden="true"
+                          focusable="false" data-prefix="fas" data-icon="arrow-right" role="img"
+                          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z">
+                          </path>
+                        </svg></i>
+                      <span>Voir le projet</span>
+                    </span>
+                    <span class="text-sm text-gray-400">Novembre 2023</span>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 px-2">
+                <h3 class="text-xl font-display font-bold mb-2 group-hover:text-orange-vibrant transition-colors">Tesla
+                  Model S</h3>
+                <p class="text-gray-400 text-sm">Décoration • Graphismes Électriques</p>
+              </div>
+            </article>
+
+            <article id="project-6" class="group cursor-pointer">
+              <div
+                class="relative overflow-hidden rounded-2xl bg-violet-medium/30 border border-violet-bright/20 hover:border-orange-vibrant/50 transition-all duration-500">
+                <div class="h-80 overflow-hidden">
+                  <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b49b2eac6-357227b7471c19b7569c.png"
+                    alt="range rover sport wrapped in matte black vinyl, luxury suv, professional photography">
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                  class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                  <div class="flex items-center space-x-2 mb-2">
+                    <span class="px-3 py-1 bg-orange-vibrant/90 rounded-full text-xs font-semibold">Covering
+                      Total</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold mb-2">Range Rover Sport</h3>
+                  <p class="text-gray-300 text-sm mb-4">Noir mat intégral avec protection totale. Look discret et
+                    premium pour ce SUV de luxe.</p>
+                  <div class="flex items-center justify-between">
+                    <span class="text-orange-vibrant font-semibold flex items-center space-x-2">
+                      <i data-fa-i2svg=""><svg class="svg-inline--fa fa-arrow-right" aria-hidden="true"
+                          focusable="false" data-prefix="fas" data-icon="arrow-right" role="img"
+                          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z">
+                          </path>
+                        </svg></i>
+                      <span>Voir le projet</span>
+                    </span>
+                    <span class="text-sm text-gray-400">Octobre 2023</span>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 px-2">
+                <h3 class="text-xl font-display font-bold mb-2 group-hover:text-orange-vibrant transition-colors">Range
+                  Rover Sport</h3>
+                <p class="text-gray-400 text-sm">Covering Total • Noir Mat Premium</p>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section id="cta-section" class="relative py-20 overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-r from-orange-vibrant/20 to-violet-bright/20"></div>
+          <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-1/4 w-96 h-96 bg-orange-vibrant rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-violet-bright rounded-full blur-3xl"></div>
+          </div>
+          <div class="relative max-w-4xl mx-auto px-6 text-center">
+            <h2
+              class="text-4xl md:text-5xl font-display font-bold mb-6 bg-gradient-to-r from-orange-vibrant to-violet-bright bg-clip-text text-transparent">
+              Prêt à Transformer Votre Véhicule ?
+            </h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+              Contactez-nous dès aujourd'hui pour un devis gratuit et personnalisé. Notre équipe à Riaz est prête à
+              donner vie à votre projet.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <button
+                class="w-full sm:w-auto bg-gradient-to-r from-orange-vibrant to-orange-light px-8 py-4 rounded-full font-bold text-lg shadow-xl shadow-orange-vibrant/30 hover:scale-105 transition-transform text-white">
+                Demander un Devis
+              </button>
+              <button
+                class="w-full sm:w-auto bg-violet-medium/50 border-2 border-violet-bright px-8 py-4 rounded-full font-bold text-lg hover:bg-violet-bright/30 transition-all flex items-center gap-2 text-white">
+                <svg class="w-6 h-6 mr-2 svg-inline--fa fa-phone" aria-hidden="true" focusable="false" data-prefix="fas"
+                  data-icon="phone" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                  data-fa-i2svg="">
+                  <path fill="currentColor"
+                    d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z">
+                  </path>
+                </svg>
+                Nous Appeler
+              </button>
+            </div>
+            <div class="mt-12 flex flex-wrap items-center justify-center gap-8 text-gray-400">
+              <div class="flex items-center space-x-2">
+                <svg class="w-5 h-5 svg-inline--fa fa-shield-halved text-orange-vibrant" aria-hidden="true"
+                  focusable="false" data-prefix="fas" data-icon="shield-halved" role="img"
+                  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+                  <path fill="currentColor"
+                    d="M256 0c4.6 0 9.2 1 13.4 2.9L457.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0zm0 66.8V444.8C394 378 431.1 230.1 432 141.4L256 66.8l0 0z">
+                  </path>
+                </svg>
+                <span>Garantie 5 ans</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <svg class="w-5 h-5 svg-inline--fa fa-clock text-orange-vibrant" aria-hidden="true" focusable="false"
+                  data-prefix="fas" data-icon="clock" role="img" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 512 512" data-fa-i2svg="">
+                  <path fill="currentColor"
+                    d="M256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z">
+                  </path>
+                </svg>
+                <span>Livraison rapide</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <svg class="w-5 h-5 svg-inline--fa fa-award text-orange-vibrant" aria-hidden="true" focusable="false"
+                  data-prefix="fas" data-icon="award" role="img" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 384 512" data-fa-i2svg="">
+                  <path fill="currentColor"
+                    d="M173.8 5.5c11-7.3 25.4-7.3 36.4 0L228 17.2c6 3.9 13 5.8 20.1 5.4l21.3-1.3c13.2-.8 25.6 6.4 31.5 18.2l9.6 19.1c3.2 6.4 8.4 11.5 14.7 14.7L344.5 83c11.8 5.9 19 18.3 18.2 31.5l-1.3 21.3c-.4 7.1 1.5 14.2 5.4 20.1l11.8 17.8c7.3 11 7.3 25.4 0 36.4L366.8 228c-3.9 6-5.8 13-5.4 20.1l1.3 21.3c.8 13.2-6.4 25.6-18.2 31.5l-19.1 9.6c-6.4 3.2-11.5 8.4-14.7 14.7L301 344.5c-5.9 11.8-18.3 19-31.5 18.2l-21.3-1.3c-7.1-.4-14.2 1.5-20.1 5.4l-17.8 11.8c-11 7.3-25.4 7.3-36.4 0L156 366.8c-6-3.9-13-5.8-20.1-5.4l-21.3 1.3c-13.2 .8-25.6-6.4-31.5-18.2l-9.6-19.1c-3.2-6.4-8.4-11.5-14.7-14.7L39.5 301c-11.8-5.9-19-18.3-18.2-31.5l1.3-21.3c.4-7.1-1.5-14.2-5.4-20.1L5.5 210.2c-7.3-11-7.3-25.4 0-36.4L17.2 156c3.9-6 5.8-13 5.4-20.1l-1.3-21.3c-.8-13.2 6.4-25.6 18.2-31.5l19.1-9.6C65 70.2 70.2 65 73.4 58.6L83 39.5c5.9-11.8 18.3-19 31.5-18.2l21.3 1.3c7.1 .4 14.2-1.5 20.1-5.4L173.8 5.5zM272 192a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM1.3 441.8L44.4 339.3c.2 .1 .3 .2 .4 .4l9.6 19.1c11.7 23.2 36 37.3 62 35.8l21.3-1.3c.2 0 .5 0 .7 .2l17.8 11.8c5.1 3.3 10.5 5.9 16.1 7.7l-37.6 89.3c-2.3 5.5-7.4 9.2-13.3 9.7s-11.6-2.2-14.8-7.2L74.4 455.5l-56.1 8.3c-5.7 .8-11.4-1.5-15-6s-4.3-10.7-2.1-16zm248 60.4L211.7 413c5.6-1.8 11-4.3 16.1-7.7l17.8-11.8c.2-.1 .4-.2 .7-.2l21.3 1.3c26 1.5 50.3-12.6 62-35.8l9.6-19.1c.1-.2 .2-.3 .4-.4l43.2 102.5c2.2 5.3 1.4 11.4-2.1 16s-9.3 6.9-15 6l-56.1-8.3-32.2 49.2c-3.2 5-8.9 7.7-14.8 7.2s-11-4.3-13.3-9.7z">
+                  </path>
+                </svg>
+                <span>Matériaux premium</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+    <div class="page hidden" id="contact">
+      <main id="main-content" class="pt-20 bg-dark-bg">
+        <section id="hero-image" class="relative h-[500px] overflow-hidden">
+          <img class="w-full h-full object-cover"
+            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/5e5b5cc655-8c9bb41326d39d25e93d.png"
+            alt="luxury sports car with purple and orange vinyl wrap in professional automotive workshop, dramatic lighting, high-end car detailing">
+          <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/50 to-dark-bg"></div>
+          <div class="absolute bottom-12 left-0 right-0 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold text-white mb-4">Contactez-Nous</h1>
+            <p class="text-xl text-gray-300">Transformez votre véhicule avec nos experts</p>
+          </div>
+        </section>
+
+        <section id="contact-section" class="py-20 px-6 bg-black">
+          <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12">
+              <div id="contact-form-container"
+                class="bg-dark-card rounded-2xl p-8 md:p-10 border border-violet-deep/30 shadow-2xl">
+                <h2 class="text-3xl font-bold text-white mb-2">Demandez un Devis</h2>
+                <p class="text-gray-400 mb-8">Remplissez le formulaire et nous vous répondrons rapidement</p>
+
+                <form id="contact-form">
+                  <div class="mb-6">
+                    <label class="block text-gray-300 font-medium mb-2" for="name">Nom complet</label>
+                    <input
+                      class="w-full px-4 py-3 bg-black/50 border border-violet-deep/50 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-orange-vibrant transition"
+                      id="name" type="text" placeholder="Votre nom" required="">
+                  </div>
+
+                  <div class="mb-6">
+                    <label class="block text-gray-300 font-medium mb-2" for="email">Email</label>
+                    <input
+                      class="w-full px-4 py-3 bg-black/50 border border-violet-deep/50 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-orange-vibrant transition"
+                      id="email" type="email" placeholder="votre@email.com" required="">
+                  </div>
+
+                  <div class="mb-6">
+                    <label class="block text-gray-300 font-medium mb-2" for="service">Type de service</label>
+                    <div class="relative">
+                      <select
+                        class="w-full px-4 py-3 bg-black/50 border border-violet-deep/50 rounded-lg text-white appearance-none focus:outline-none focus:border-orange-vibrant transition"
+                        id="service" required="">
+                        <option value="">Sélectionnez un service</option>
+                        <option value="covering-total">Covering Total</option>
+                        <option value="covering-partiel">Covering Partiel</option>
+                        <option value="vitres-teintees">Vitres Teintées</option>
+                        <option value="protection-peinture">Protection Peinture</option>
+                        <option value="personnalisation">Personnalisation</option>
+                        <option value="autre">Autre</option>
+                      </select>
+                      <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                        <i data-fa-i2svg=""><svg class="svg-inline--fa fa-chevron-down" aria-hidden="true"
+                            focusable="false" data-prefix="fas" data-icon="chevron-down" role="img"
+                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+                            <path fill="currentColor"
+                              d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z">
+                            </path>
+                          </svg></i>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mb-8">
+                    <label class="block text-gray-300 font-medium mb-2" for="message">Message</label>
+                    <textarea
+                      class="w-full px-4 py-3 bg-black/50 border border-violet-deep/50 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-orange-vibrant transition resize-none"
+                      id="message" rows="5" placeholder="Décrivez votre projet..." required=""></textarea>
+                  </div>
+
+                  <button
+                    class="w-full bg-gradient-to-r from-orange-vibrant to-orange-600 text-white font-semibold py-4 rounded-lg hover:shadow-lg hover:shadow-orange-vibrant/50 transform hover:scale-105 transition duration-300"
+                    type="submit">
+                    <i class="mr-2">
+                      <svg class="w-5 h-5 text-base inline-block" aria-hidden="true" focusable="false" data-prefix="fas"
+                        data-icon="paper-plane" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                        <path fill="currentColor"
+                          d="M498.1 5.6c10.1 7 15.4 19.1 13.5 31.2l-64 416c-1.5 9.7-7.4 18.2-16 23s-18.9 5.4-28 1.6L284 427.7l-68.5 74.1c-8.9 9.7-22.9 12.9-35.2 8.1S160 493.2 160 480V396.4c0-4 1.5-7.8 4.2-10.7L331.8 202.8c5.8-6.3 5.6-16-.4-22s-15.7-6.4-22-.7L106 360.8 17.7 316.6C7.1 311.3 .3 300.7 0 288.9s5.9-22.8 16.1-28.7l448-256c10.7-6.1 23.9-5.5 34 1.4z" />
+                      </svg>
+                    </i>
+                    Envoyer la demande
+                  </button>
+
+                </form>
+              </div>
+
+              <div id="contact-info-container" class="space-y-8">
+                <div class="bg-gradient-to-br from-violet-deep to-violet-light rounded-2xl p-8 text-white shadow-2xl">
+                  <h3 class="text-2xl font-bold mb-6">Nos Coordonnées</h3>
+
+                  <div class="space-y-5">
+                    <div class="flex items-start">
+                      <div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                        <svg class="w-6 h-6 svg-inline--fa fa-location-dot" aria-hidden="true" focusable="false"
+                          data-prefix="fas" data-icon="location-dot" role="img" xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 384 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z">
+                          </path>
+                        </svg>
+                      </div>
+                      <div>
+                        <p class="font-semibold mb-1">Adresse</p>
+                        <p class="text-white/90">Riaz, 1632<br>Suisse</p>
+                      </div>
+                    </div>
+
+                    <div class="flex items-start">
+                      <div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                        <svg class="w-6 h-6 svg-inline--fa fa-phone" aria-hidden="true" focusable="false"
+                          data-prefix="fas" data-icon="phone" role="img" xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 512 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z">
+                          </path>
+                        </svg>
+                      </div>
+                      <div>
+                        <p class="font-semibold mb-1">Téléphone</p>
+                        <a href="tel:+41261234567" class="text-white/90 hover:text-orange-vibrant transition">+41 26 123
+                          45 67</a>
+                      </div>
+                    </div>
+
+                    <div class="flex items-start">
+                      <div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                        <svg class="w-6 h-6 svg-inline--fa fa-envelope" aria-hidden="true" focusable="false"
+                          data-prefix="fas" data-icon="envelope" role="img" xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 512 512" data-fa-i2svg="">
+                          <path fill="currentColor"
+                            d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z">
+                          </path>
+                        </svg>
+                      </div>
+                      <div>
+                        <p class="font-semibold mb-1">Email</p>
+                        <a href="mailto:contact@kaelissfactory.ch"
+                          class="text-white/90 hover:text-orange-vibrant transition">contact@kaelissfactory.ch</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-dark-card rounded-2xl p-8 border border-violet-deep/30">
+                  <h3 class="text-2xl font-bold text-white mb-6">Suivez-Nous</h3>
+                  <div class="flex space-x-4">
+                    <a href="#"
+                      class="w-14 h-14 bg-gradient-to-br from-purple-600 to-pink-500 rounded-lg flex items-center justify-center text-white hover:shadow-lg hover:shadow-purple-500/50 transform hover:scale-110 transition duration-300">
+                      <svg class="w-8 h-8 svg-inline--fa fa-instagram" aria-hidden="true" focusable="false"
+                        data-prefix="fab" data-icon="instagram" role="img" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 448 512" data-fa-i2svg="">
+                        <path fill="currentColor"
+                          d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z">
+                        </path>
+                      </svg>
+                    </a>
+                    <a href="#"
+                      class="w-14 h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center text-white hover:shadow-lg hover:shadow-green-500/50 transform hover:scale-110 transition duration-300">
+                      <svg class="w-8 h-8 svg-inline--fa fa-whatsapp" aria-hidden="true" focusable="false"
+                        data-prefix="fab" data-icon="whatsapp" role="img" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 448 512" data-fa-i2svg="">
+                        <path fill="currentColor"
+                          d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z">
+                        </path>
+                      </svg>
+                    </a>
+                    <a href="#"
+                      class="w-14 h-14 bg-gradient-to-br from-blue-600 to-blue-700 rounded-lg flex items-center justify-center text-white hover:shadow-lg hover:shadow-blue-500/50 transform hover:scale-110 transition duration-300">
+                      <svg class="w-8 h-8 svg-inline--fa fa-facebook-f" aria-hidden="true" focusable="false"
+                        data-prefix="fab" data-icon="facebook-f" role="img" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 320 512" data-fa-i2svg="">
+                        <path fill="currentColor"
+                          d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z">
+                        </path>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="bg-dark-card rounded-2xl p-8 border border-violet-deep/30">
+                  <h3 class="text-2xl font-bold text-white mb-4">Horaires d'Ouverture</h3>
+                  <div class="space-y-3 text-gray-300">
+                    <div class="flex justify-between">
+                      <span>Lundi - Vendredi</span>
+                      <span class="text-orange-vibrant font-medium">08:00 - 18:00</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span>Samedi</span>
+                      <span class="text-orange-vibrant font-medium">09:00 - 16:00</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span>Dimanche</span>
+                      <span class="text-gray-500">Fermé</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </main>
+
+  <footer id="footer" class="bg-black border-t border-gray-800 py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div class="flex items-center space-x-3 mb-4">
+            <div class="w-13 h-13">
+              <img src="./assets/logokaeliss.png" alt="">
+            </div>
+            <div class="text-lg font-bold text-white">Kaeliss Factory</div>
+          </div>
+          <p class="text-gray-400 text-sm">
+            Votre expert en covering et personnalisation automobile à Riaz
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold mb-4 text-kaeliss-orange">Services</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="#services" class="hover:text-kaeliss-orange transition">Covering complet</a></li>
+            <li><a href="#services" class="hover:text-kaeliss-orange transition">Covering partiel</a></li>
+            <li><a href="#services" class="hover:text-kaeliss-orange transition">Marquage publicitaire</a></li>
+            <li><a href="#services" class="hover:text-kaeliss-orange transition">Vitres teintées</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold mb-4 text-kaeliss-orange">Navigation</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="#accueil" class="hover:text-kaeliss-orange transition">Accueil</a></li>
+            <li><a href="#about" class="hover:text-kaeliss-orange transition">À propos</a></li>
+            <li><a href="#portfolio" class="hover:text-kaeliss-orange transition">Portfolio</a></li>
+            <li><a href="#contact" class="hover:text-kaeliss-orange transition">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold mb-4 text-kaeliss-orange">Contact</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li>1632 Riaz, Suisse</li>
+            <li>+41 XX XXX XX XX</li>
+            <li>contact@kaeliss-factory.ch</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+        <p class="text-gray-400 text-sm">© 2024 Kaeliss Factory. Tous droits réservés.</p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+          <a href="#" class="text-gray-400 text-sm hover:text-kaeliss-orange transition">Mentions légales</a>
+          <a href="#" class="text-gray-400 text-sm hover:text-kaeliss-orange transition">Politique de
+            confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

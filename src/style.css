@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+*{
+  font-family: sans-serif;
+}
+
+.active-nav {
+  @apply text-orange-500 font-semibold border-b-2 border-orange-500;
+}
+
+@theme {
+  --color-violet-deep: oklch(55% 0.22 300);
+  --color-violet-light: oklch(70% 0.20 300);
+  --color-orange-vibrant: oklch(72% 0.18 50);
+  --color-dark-bg: oklch(14% 0.02 255);
+  --color-dark-card: oklch(19% 0.02 255);
+
+  --color-kaeliss-purple: #6B21A8;
+  --color-kaeliss-orange: #F97316;
+  --color-kaeliss-dark: '#0F0F0F';
+
+  
+  /*--color-violet-deep: #1a0a2e;*/
+  --color-violet-medium: #2d1b4e;
+  --color-violet-bright: #6c3fb5;
+  --color-orange-vibrant: #ff6b35;
+  --color-orange-light: #ff8c5a;
+  
+}
+
+
+
+.before-after-container {
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Estilo para a imagem "Depois" que será recortada */
+.after-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    clip-path: inset(0 50% 0 0); /* Estado inicial: mostra metade */
+    transition: clip-path 0.3s ease;
+}
+
+/* Estilo para a linha deslizante */
+.slider-line {
+    position: absolute;
+    top: 0;
+    left: 50%; /* Estado inicial: centro */
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, #F97316, #6B21A8);
+    cursor: ew-resize;
+    z-index: 10;
+    box-shadow: 0 0 20px rgba(249, 115, 22, 0.5);
+    transform: translateX(-50%); /* Centraliza a linha */
+}
+
+/* Estilo para a alça (círculo) do controle deslizante */
+.slider-handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #F97316, #6B21A8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo de exemplo para um efeito de texto gradiente (não relacionado ao slider) */
+.gradient-text {
+    background: linear-gradient(135deg, #F97316, #6B21A8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Estilos de exemplo para efeitos de hover (não relacionados ao slider) */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(107, 33, 168, 0.3);
+}
+
+/* Estilos de exemplo para animação de fade-in (não relacionados ao slider) */
+.animate-fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
